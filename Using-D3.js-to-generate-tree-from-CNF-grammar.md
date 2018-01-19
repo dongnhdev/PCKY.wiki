@@ -1,5 +1,7 @@
 CNF syntax: 
+```
 S(NP(nam) VP(VB(học) NP(bài)))
+```
 
 D3.js syntax:
 ```
