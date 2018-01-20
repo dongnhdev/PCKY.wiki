@@ -33,4 +33,26 @@ D3.js syntax:
 ]
 ```
 
+```
+[{
+	"name": "S",
+	"children": [{
+			"name": "NP",
+			"children": [{
+				"name": "nam"
+			}]
+		},
+		{
+			"name": "VP",
+			"children": [{
+				"name": "VB",
+				"children": [{"name": "học"}]
+			}, {
+				"name": "NP",
+				"children": [{"name": "bài"}]
+			}]
+		}
+	]
+}]
+```
 http://bl.ocks.org/d3noob/8323795
