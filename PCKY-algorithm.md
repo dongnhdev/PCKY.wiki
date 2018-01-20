@@ -23,3 +23,14 @@ Thuật toán truy ngược tạo văn phạm cnf:
     return "#{node.type}(#{unfold(node.left)} #{unfold(node.right)})"
   end
 ```
+
+Thuật toán tính tổng xác suất của cây:
+
+```
+def tree_freq(node)
+    if node.left.nil? and node.right.nil?
+        return node.freq
+    end
+    return tree_freq(node.left) * tree_freq(node.right) * node.freq
+end
+```
